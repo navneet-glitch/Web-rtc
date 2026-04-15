@@ -1,0 +1,29 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; display: flex; flex-direction: column; align-items: center; }
+#container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); width: 1000px; max-width: 95%; }
+h1 { text-align: center; margin-bottom: 5px; }
+#join-container { display: flex; justify-content: center; gap: 10px; margin-bottom: 20px; }
+#room-controls { text-align: center; margin-bottom: 20px; font-weight: bold; background: #eee; padding: 10px; border-radius: 5px;}
+input[type="text"] { padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+button { padding: 10px 15px; border: none; background: #28a745; color: white; cursor: pointer; border-radius: 4px; }
+button:disabled { background: #ccc; cursor: not-allowed; }
+button:hover:not(:disabled) { background: #218838; }
+.disabled-label { color: gray; }
+
+#controls-section { display: flex; justify-content: center; gap: 10px; margin-bottom: 15px; }
+#mute-audio-btn, #mute-video-btn { background: #007bff; }
+#mute-audio-btn:hover, #mute-video-btn:hover { background: #0056b3; }
+#mute-audio-btn.muted, #mute-video-btn.muted { background: #dc3545; }
+
+#media-container { display: flex; flex-direction: column; gap: 20px; }
+#video-section { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+.video-box { flex: 1; min-width: 250px; max-width: 350px; text-align: center; }
+video { width: 100%; aspect-ratio: 4/3; background: black; border-radius: 4px; object-fit: cover; }
+
+#chat-section { display: flex; flex-direction: column; height: 250px; border: 1px solid #ddd; border-radius: 4px; }
+#chat-section h3 { margin: 0; padding: 10px; background: #f8f9fa; border-bottom: 1px solid #ddd; }
+#chat-box { flex: 1; padding: 10px; overflow-y: auto; display: flex; flex-direction: column; gap: 5px; background: #fff; }
+.chat-input-area { display: flex; padding: 10px; background: #f8f9fa; border-top: 1px solid #ddd; gap: 10px; }
+#chat-input { flex: 1; }
+.message { padding: 8px 12px; border-radius: 4px; max-width: 80%; word-wrap: break-word; }
+.message.local { background: #007bff; color: white; align-self: flex-end; }
+.message.remote { background: #e9ecef; color: black; align-self: flex-start; }

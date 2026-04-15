@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebRTC Chat & Video (Group)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <h1>WebRTC Mesh Video Chat</h1>
+        
+        <div id="join-container">
+            <input type="text" id="room-id" placeholder="Enter Room ID" />
+            <button id="join-btn">Join Room</button>
+        </div>
+
+        <div id="room-controls" style="display: none;">
+            <label id="group-toggle-label" class="disabled-label">
+                <input type="checkbox" id="group-toggle" disabled checked /> Allow Group Call (Max 2 if disabled)
+            </label>
+        </div>
+
+        <div id="media-container" style="display: none;">
+            <div id="controls-section">
+                <button id="mute-audio-btn">Mute Audio</button>
+                <button id="mute-video-btn">Stop Video</button>
+            </div>
+            
+            <div id="video-section">
+                <!-- Local video always here -->
+                <div class="video-box" id="local-video-box">
+                    <h3>You</h3>
+                    <video id="local-video" autoplay muted playsinline></video>
+                </div>
+            </div>
+
+            <div id="chat-section">
+                <h3>Group Chat</h3>
+                <div id="chat-box"></div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Type a message..." disabled />
+                    <button id="send-btn" disabled>Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
